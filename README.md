@@ -1,18 +1,32 @@
-# 💫 About Me:
-<h1 align="center">Sagar Pradhan</h1><br><h3 align="center">AI/ML Engineer • Backend Developer • Building Real Systems</h3><br>I build AI-powered systems and backend applications that solve real-world problems.<br><br>- 🤖 Developed YOLO-based obstacle detection system for real-time road safety<br>- 🧠 Built ML models (90%+ accuracy) for predictive analytics applications<br>- ⚙️ Designed full-stack platforms with RBAC and scalable backend APIs<br>- 🧪 Experience in automated testing, debugging, and system reliability improvement<br>### ⚙️ Core Stack<br><br>- AI/ML: YOLOv8, Scikit-Learn, Pandas, NumPy  <br>- Backend: Flask, Node.js, REST APIs  <br>- Frontend: React.js  <br>- Data: SQL, Data Pipelines, Feature Engineering  <br>- Tools: Git, Selenium, JIRA  <br>### 🔥 Featured Projects<br><br>🚧 AI Traffic Obstacle Detection (YOLOv8)  <br>- Built real-time hazard detection system using computer vision  <br>- Integrated voice alerts for visually impaired users  <br>- Enabled hands-free navigation using speech commands  <br><br>📊 Crypto Prediction Web App  <br>- Built ML models (Random Forest, Linear Regression) with 90%+ accuracy  <br>- Designed data pipelines reducing processing time by 40%  <br>- Deployed REST APIs for real-time predictions  <br><br>🏫 Student Portal (IIT Bhubaneswar)  <br>- Developed full-stack system with Role-Based Access Control (RBAC)  <br>- Improved navigation speed and accessibility  <br>- Streamlined academic data handling  <br><br>### 💼 Experience<br><br>AI/ML Intern – Infosys Springboard  <br>- Worked on AI model implementation and real-world use cases  <br><br>QA & Testing Intern – PRAM Edutech  <br>- Identified 20+ critical bugs through automated testing  <br>- Improved system stability by 15%  <br>- Collaborated with developers to optimize UI/UX performance  <br>### 🏆 Achievements<br><br>- 🥇 5th Position – IIT Bhubaneswar Web Hackathon (2025)  <br>- 🚀 Built AI systems using minimal resources  <br>- 🧠 Strong problem-solving background  <br><br>### 📫 Connect<br><br>- Email: tsagar5555@gmail.com  <br>- LinkedIn: https://www.linkedin.com/in/t-sagar-pradhan-530036300/  <br>- GitHub: (your profile)  <br>
+# T. Sagar Pradhan
 
+**B.Tech CSIT · 2027 | Applied AI · Software QA · Backend Engineering**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/t-sagar-pradhan-530036300/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tsagar5555@gmail.com) 
+I am a Computer Science and Information Technology student at SOA University, interested in practical AI, reliable software, backend APIs and SAP ABAP. I am open to graduate opportunities across India.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=T-Sagar-Pradhan&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=T-Sagar-Pradhan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=T-Sagar-Pradhan&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Featured work
 
----
-[![](https://visitcount.itsvg.in/api?id=T-Sagar-Pradhan&icon=0&color=0)](https://visitcount.itsvg.in)
+| Project | What it demonstrates | Explore |
+| --- | --- | --- |
+| **CaseLens** | Financial intent classification across 77 categories, score calibration, review routing, synthetic event replay. BANKING77 official test accuracy: **90.88%** (3,080 messages). | [Demo](https://t-sagar-pradhan.github.io/CaseLens/v2/public/) · [Source](https://github.com/T-Sagar-Pradhan/CaseLens/tree/main/v2) |
+| **RoadVision** | YOLOv8n object detection with ONNX Runtime Web, FastAPI, class-aware NMS, IoU tracking and review-region visualization. | [Demo](https://t-sagar-pradhan.github.io/CaseLens/roadvision/public/) · [Source](https://github.com/T-Sagar-Pradhan/CaseLens/tree/main/roadvision) |
+| **CareerForge Studio** | Resume editing, readable PDF export, heuristic JD matching, local persistence, optional authenticated backend and automated tests. | [Demo](https://aicte-batch-1-resume-builder.vercel.app/studio/index.html) · [Source](https://github.com/T-Sagar-Pradhan/AICTE-BATCH-1-RESUME-BUILDER) |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+These are AI-assisted portfolio implementations and educational research demonstrations. CaseLens uses a public benchmark and synthetic ledger events; RoadVision uses a pretrained model, not a validated driving system. RoadVision and CareerForge extend my earlier project concepts.
+
+## Interests and tools
+
+- **Applied AI:** Python, scikit-learn, Pandas, NumPy, YOLOv8, ONNX
+- **Backend and data:** REST APIs, FastAPI, Flask, SQLite, SQL
+- **Frontend:** React, JavaScript, HTML/CSS
+- **Quality:** Manual testing, Selenium, debugging, Git and GitHub Actions
+- **Learning:** SAP ABAP Cloud
+
+## Experience
+
+- AI/ML internship — Infosys Springboard
+- QA and testing internship — PRAM Edutech
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/t-sagar-pradhan-530036300/) · [GitHub](https://github.com/T-Sagar-Pradhan) · [Email](mailto:tsagar5555@gmail.com)
